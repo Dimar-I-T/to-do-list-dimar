@@ -50,7 +50,7 @@ export default function Landing() {
 
   const ambilData = useCallback(
     async (search = '') => {
-      const response = await fetch("http://localhost:5001/tasks?search=" + search, {
+      const response = await fetch("https://to-do-list-dimar-backend.vercel.app/tasks?search=" + search, {
         method: "GET",
         credentials: "include",
         headers: {
@@ -120,7 +120,7 @@ export default function Landing() {
     setKosong(kosongd);
 
     if (!iTitle && !iDescription && !iTahun && !iBulan && !iHari) {
-      const response = await fetch('http://localhost:5001/tasks', {
+      const response = await fetch('https://to-do-list-dimar-backend.vercel.app/tasks', {
         method: "POST",
         headers: {
           Authorization: `Bearer ${localStorage.getItem('token')}`,
@@ -167,7 +167,7 @@ export default function Landing() {
     setKosong(kosongd);
 
     if (!iTitle && !iDescription && !iTahun && !iBulan && !iHari) {
-      const response = await fetch(`http://localhost:5001/tasks/${formEditedData.task_id}`, {
+      const response = await fetch(`https://to-do-list-dimar-backend.vercel.app/tasks/${formEditedData.task_id}`, {
         method: "PUT",
         headers: {
           Authorization: `Bearer ${localStorage.getItem('token')}`,
@@ -256,7 +256,7 @@ export default function Landing() {
   }
 
   const handleDone = async (task_id) => {
-    const response = await fetch(`http://localhost:5001/tasks/${task_id}/done`, {
+    const response = await fetch(`https://to-do-list-dimar-backend.vercel.app/tasks/${task_id}/done`, {
       method: "PUT",
       credentials: "include",
       headers: {
@@ -301,7 +301,7 @@ export default function Landing() {
   }
 
   const handleDelete = async (task_id) => {
-    const response = await fetch(`http://localhost:5001/tasks/${task_id}`, {
+    const response = await fetch(`https://to-do-list-dimar-backend.vercel.app/tasks/${task_id}`, {
       method: "DELETE",
       credentials: "include",
       headers: {
@@ -325,7 +325,7 @@ export default function Landing() {
   }
 
   const handleSignOut = async () => {
-    const response = await fetch("http://localhost:5001/auth/logout", {
+    const response = await fetch("https://to-do-list-dimar-backend.vercel.app/auth/logout", {
       method: "POST",
       credentials: "include",
       headers: {
