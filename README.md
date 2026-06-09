@@ -1,70 +1,36 @@
-# Getting Started with Create React App
+# To-Do List Dimar
+A secure, priority-based task management web application featuring complete CRUD capabilities, user-specific data isolation, and an accessible, high-contrast user interface. Built with a decoupled architecture, the system seamlessly integrates an independently deployed React.js client and an Express.js RESTful API to ensure system modularity and scalability. All user data and tasks are securely stored in a highly normalized relational database.
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+## Live Demo
+Frontend: https://to-do-list-dimar.vercel.app <br>
+Backend API: https://to-do-list-dimar-backend.vercel.app <br>
+Backend Github: https://github.com/Dimar-I-T/to-do-list-dimar-backend
 
-## Available Scripts
+# Tech Stack
+![React.js](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Neon](https://img.shields.io/badge/Neon-00E599?style=for-the-badge&logo=neon&logoColor=black)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
+![NPM](https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white)
 
-In the project directory, you can run:
+# System Architecture
+This project utilizes a decoupled client-server architecture, ensuring a clear separation of concerns, scalability, and ease of maintenance. The system is divided into three main operational layers:
 
-### `npm start`
+### 1. Presentation Layer (Frontend)
+- Built entirely with **React.js**, delivering a responsive, high-contrast user interface tailored for accessibility.
+- Operates independently and communicates with the backend exclusively via RESTful HTTP requests.
+- Securely handles client-side state management and stores JSON Web Tokens (JWT) upon user login to maintain active sessions.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+### 2. Application Layer (Backend API)
+- Developed using **Node.js** and **Express.js**, deployed on a separate server/URL.
+- Acts as the central hub for business logic, processing complete CRUD operations for tasks and managing priority-based sorting algorithms.
+- Enforces strict security protocols through custom middleware that validates JWTs, ensuring users can only access, update, or delete their isolated data.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+### 3. Data Layer (Database)
+- Powered by **Neon (Serverless PostgreSQL)**, providing a highly reliable and scalable storage solution.
+- Structured with a strictly normalized relational database schema to eliminate data redundancy, guarantee data integrity, and establish secure foreign key relationships between `Users` and their respective `Tasks`.
 
-### `npm test`
-
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
-
-### `npm run build`
-
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
-
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
-
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+# Installation Guide
+- Clone this repository <br>
